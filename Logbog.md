@@ -5,4 +5,3 @@
 
 Idag har vi haft kick-off på projekt 4, hor vi gennemgår projektbeskrivelse...
 
-## ladida
