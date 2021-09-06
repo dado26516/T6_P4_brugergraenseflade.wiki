@@ -1,1 +1,6 @@
 Hvad frick har vi lavet idag? Her kan vi skrive, hvad vi laver på dagene.....
+------------------------------------------------------------------------------
+
+# 06-09-2021
+
+Idag har vi haft kick-off på projekt 4, hor vi gennemgår projektbeskrivelse...
