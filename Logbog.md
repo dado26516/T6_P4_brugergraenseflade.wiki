@@ -1,5 +1,5 @@
-### Hvad frick har vi lavet idag? Her kan vi skrive, hvad vi har lavet på dagene i projektforløbet (dansk er svært).....
-------------------------------------------------------------------------------
+### Hvad frick har vi lavet idag? Skriv her(Projekt):
+
 
 ## 06-09-2021
 
