@@ -8,7 +8,7 @@ Hermed lavede vi et udkast til gruppekontrakten og risikoanalysen.
 Vi oprettede en github, hvor logbog og scrumboard er samlet et sted.
 
 ## 06-09-2021
-I aften, blev HTML, JS & CSS opsætningen gjort klart.
+I aften, blev HTML, JS & CSS opsætningen gjort klar.
 
 ## 07-09-2021
 Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekontrakt og risikoanalyse. 
