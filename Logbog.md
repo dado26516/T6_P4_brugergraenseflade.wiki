@@ -10,3 +10,6 @@ Vi oprettede en github, hvor logbog og scrumboard er samlet et sted.
 
 ## 07-09-2021
 Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekontrakt og risikoanalyse. 
+
+## ladida
+blablaba
