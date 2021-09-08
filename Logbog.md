@@ -14,4 +14,5 @@ I aften, blev HTML, JS & CSS opsætningen gjort klar.
 Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekontrakt og risikoanalyse. Hermed har vi lavet et interesseanalyse.
 
 ## 08-09-2021
-Idag har der været PM møde, hvor vi fik at  vide hvor projektplanen. Hvor vi fik at vide vi skulle lave en projektplan og opdatering af gruppekontrakten. 
+I dag har der været PM møde, hvor vi fandt ud af at vores projektplan ikke var lavet korrekt, dette brugte vi så tiden på at korrigere. Derefter opdaterede gruppekontrakten. 
+Vi påbegyndte at forberede os til dataindsamling (interview og måske spørgeskema)
