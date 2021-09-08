@@ -1,4 +1,5 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
+Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
 
 ## 06-09-2021
@@ -16,3 +17,4 @@ Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekont
 ## 08-09-2021
 I dag har der været PM møde, hvor vi fandt ud af at vores projektplan ikke var lavet korrekt, dette brugte vi så tiden på at korrigere. Derefter opdaterede gruppekontrakten. 
 Vi påbegyndte at forberede os til dataindsamling (interview og måske spørgeskema)
+Logbog ska
