@@ -13,5 +13,5 @@ I aften, blev HTML, JS & CSS opsætningen gjort klar.
 ## 07-09-2021
 Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekontrakt og risikoanalyse. Hermed har vi lavet et interesseanalyse.
 
-## ladida
-blablaba
+## 08-09-2021
+Idag har der været PM møde, hvor vi fik at  vide hvor projektplanen. Hvor vi fik at vide vi skulle lave en projektplan og opdatering af gruppekontrakten. 
