@@ -18,3 +18,6 @@ Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekont
 I dag har der været PM møde, hvor vi fandt ud af at vores projektplan ikke var lavet korrekt, dette brugte vi så tiden på at korrigere. Derefter opdaterede gruppekontrakten. 
 Vi påbegyndte at forberede os til dataindsamling (interview og måske spørgeskema)
 Logbog ska
+
+## 09-09-2021
+Vi har haft undervisning i usermatrix, user scenario mapping, hvor vi lavede to midlertidige "prototyper" til de to førnævnte og gjorde spørgsmål klar til interview 
