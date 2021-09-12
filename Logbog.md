@@ -1,6 +1,25 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 12-09-2021
+Der er blevet påbegyndt en daglig projektplan, der viser hvad der skal laves på dagen, den udfyldes løbende
+scrumboard er blevet opdateret
+
+## 10-09-2021
+Der er blevet lavet en paperprototype af ucl maps ideen
+der blev udført interviews og lavet affinty diagram ud fra denne data. vi kom frem til at der var et behov for et ucl maps
+der blev lavet scenario mapping af ucl maps ideen
+
+## 09-09-2021
+Vi har haft undervisning i usermatrix, user scenario mapping, hvor vi lavede to midlertidige "prototyper" til de to førnævnte og gjorde spørgsmål klar til interview 
+
+## 08-09-2021
+I dag har der været PM møde, hvor vi fandt ud af at vores projektplan ikke var lavet korrekt, dette brugte vi så tiden på at korrigere. Derefter opdaterede gruppekontrakten. 
+Vi påbegyndte at forberede os til dataindsamling (interview og måske spørgeskema)
+Logbog ska
+
+## 07-09-2021
+Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekontrakt og risikoanalyse. Hermed har vi lavet et interesseanalyse.
 
 ## 06-09-2021
 
@@ -10,14 +29,3 @@ Vi oprettede en github, hvor logbog og scrumboard er samlet et sted.
 
 #### 19:30
 I aften, blev HTML, JS & CSS opsætningen gjort klar.
-
-## 07-09-2021
-Idag gjorde vi github klar for alle teammedlemmer og opdaterede vores gruppekontrakt og risikoanalyse. Hermed har vi lavet et interesseanalyse.
-
-## 08-09-2021
-I dag har der været PM møde, hvor vi fandt ud af at vores projektplan ikke var lavet korrekt, dette brugte vi så tiden på at korrigere. Derefter opdaterede gruppekontrakten. 
-Vi påbegyndte at forberede os til dataindsamling (interview og måske spørgeskema)
-Logbog ska
-
-## 09-09-2021
-Vi har haft undervisning i usermatrix, user scenario mapping, hvor vi lavede to midlertidige "prototyper" til de to førnævnte og gjorde spørgsmål klar til interview 
