@@ -1,6 +1,9 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 13-09-2021
+Vi er blevet undervist I javascript og brugt matematik og funktioner til at kunne udregne moms, fra en pris.
+
 ## 12-09-2021
 Der er blevet påbegyndt en daglig projektplan, der viser hvad der skal laves på dagen, den udfyldes løbende
 scrumboard er blevet opdateret
