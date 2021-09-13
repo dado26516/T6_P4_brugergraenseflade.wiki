@@ -5,6 +5,9 @@ Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 Vi er blevet undervist I javascript og brugt matematik og funktioner til at kunne udregne moms, fra en pris.
 Idag har vi lavet personaer, affinity dokumentation, moodboard, visuel board. Hermed har vi reviewede vores userflow.
 
+#### 14:30
+I gruppen delte vi 4 opgaver op: Tore satte sig til at lave et moodboard af vores valgte løsning, Arton satte sig til at lave et visueltboard, Hedinn og Danni satte sig til at viderudvikle på affinity boarded og lave personaer.
+
 ## 12-09-2021
 Der er blevet påbegyndt en daglig projektplan, der viser hvad der skal laves på dagen, den udfyldes løbende
 scrumboard er blevet opdateret
