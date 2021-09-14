@@ -1,6 +1,9 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 14-09-2021
+Idag arbejdede vi på userflow og for skab overblik over forskellige tasks. Efterfølgende arbejdede vi med wireflows. Hermed har vi også lavet  lo-fi wireframe over appen. Udfra feedbacken fik vi at vide vi skal passe på med at gå for bredt.
+
 ## 13-09-2021
 Vi er blevet undervist I javascript og brugt matematik og funktioner til at kunne udregne moms, fra en pris.
 Idag har vi lavet personaer, affinity dokumentation, moodboard, visuel board. Hermed har vi reviewede vores userflow.
