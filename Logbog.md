@@ -1,6 +1,11 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 16-09-2021
+vi lavede brugertest på klassen.
+brugertesten blev lavet på prototypen vi fik færdiggjort.
+vi fik noget ny data fra brugertesten som vi kunne tage med i vores overvejelser
+
 ## 15-09-2021
 vi er påbegyndt at lave en styleguide.
 Vi blev færdig med at lave low fidelity wireframe, samt en prototype af det.
