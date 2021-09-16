@@ -4,7 +4,7 @@ Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 ## 16-09-2021
 vi lavede brugertest på klassen.
 brugertesten blev lavet på prototypen vi fik færdiggjort.
-vi fik noget ny data fra brugertesten som vi kunne tage med i vores overvejelser
+vi fik noget ny data fra brugertesten som vi kunne tage med i vores overvejelser. Hermed har vi bygget videre mockuppen og dermed begyndt at anvende 3d- modellering for skabe et 3d billed af bygninger. Derudover har vi lavet personaer færdig, og styleguide bliver opdateret. Vi fandt flere inspirationskilder. 
 
 ## 15-09-2021
 vi er påbegyndt at lave en styleguide.
