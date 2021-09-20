@@ -1,6 +1,9 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 17-09-21
+Tore havde PM møde, hvor han spurgte ind til hvordan vi skulle lave card sorting, og vi fandt ud af at vi ikke behøvede at lave så mange cards som card sorting anbefaler. Udover det blev vi færdige med vores mockup, så nu skal den bare testes for fejl og mangler.
+
 ## 16-09-2021
 vi lavede brugertest på klassen.
 brugertesten blev lavet på prototypen vi fik færdiggjort.
