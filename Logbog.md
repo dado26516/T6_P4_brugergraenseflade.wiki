@@ -2,7 +2,9 @@
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
 ## 18-09-21
-Idag arbejdede vi videre oog lavede cardsorting for at danne et syn på hvad folk forventer, hvor de forskellige interaktioner er placeret i systemet, dermed har vi anvendt 3m vas for at teste fokuspunkter på app-prototypen for at forbedre og at optimere appen
+Idag arbejdede vi videre oog lavede cardsorting for at danne et syn på hvad folk forventer, hvor de forskellige interaktioner er placeret i systemet, dermed har vi anvendt 3m vas for at teste fokuspunkter på app-prototypen for at forbedre og at optimere appen.
+Udover det kiggede vi også på æstetisk og adfærdsanalyse, for at se om vi kunne forbedre vores design. Det kunne vi være at lave lidt om på kontrasten med sekundær information.
+Der blev igen arbejdet videre med styleguiden.
 
 ## 17-09-21
 Tore havde PM møde, hvor han spurgte ind til hvordan vi skulle lave card sorting, og vi fandt ud af at vi ikke behøvede at lave så mange cards som card sorting anbefaler. Udover det blev vi færdige med vores mockup, så nu skal den bare testes for fejl og mangler.
