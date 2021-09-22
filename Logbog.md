@@ -1,6 +1,9 @@
 ### Hvad frick har vi lavet idag? Skriv her(Projekt):
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 21-09-21
+Idag arbejdede vi videre på appen. Her lavede vi login-funktion, og der blevet arbejdet med layoutet. Hermed arbejder lavede vi en plakat og er igang med mediekanal med en SOme side. 
+
 ## 20-09-21
 Idag arbejdede vi videre oog lavede cardsorting for at danne et syn på hvad folk forventer, hvor de forskellige interaktioner er placeret i systemet, dermed har vi anvendt 3m vas for at teste fokuspunkter på app-prototypen for at forbedre og at optimere appen.
 Udover det kiggede vi også på æstetisk og adfærdsanalyse, for at se om vi kunne forbedre vores design. Det kunne vi være at lave lidt om på kontrasten med sekundær information.
