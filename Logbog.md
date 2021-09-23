@@ -1,5 +1,8 @@
-### Hvad frick har vi lavet idag? Skriv her(Projekt):
+### Hvad frick har vi lavet idag? 
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
+
+## 22-09-21
+Vi fik lavet en mediekanal instagram. I koden fik vi lavet dropdown søgebar. Og begyndt at style de forskellige sider som login-siden og forside
 
 ## 21-09-21
 Idag arbejdede vi videre på appen. Her lavede vi login-funktion, og der blevet arbejdet med layoutet. Hermed arbejder lavede vi en plakat og er igang med mediekanal med en SOme side. 
