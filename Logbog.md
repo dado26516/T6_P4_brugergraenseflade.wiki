@@ -1,6 +1,9 @@
 ### Hvad frick har vi lavet idag? 
 Logbog skal skrives hver dag, og skal indeholde hvad vi har lært.
 
+## 27-09-21
+Vi blev færdig med at lave Indesign rapport.
+
 ## 24-09-21
 Vi havde feedback med rasmus, og fik at vide at vores research med ui patterns ikke var fyldestgørende nok da det var på makro niveau. det bedre at have billeder som er snippets af et ui pattern, end et helt interface.
 Han gav også feedback på vores styleguide, og sagde den var fin, men at vi skulle style den så den mindede mere om ucl end den gjorde oprindeligt, ellers skulle der også tilføjes forklarende tekst.
